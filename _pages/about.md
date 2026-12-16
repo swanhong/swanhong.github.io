@@ -14,6 +14,10 @@ redirect_from:
  My primary research focuses on practical applications of cryptosystems, especially in homomorphic encryption, privacy-preserving machine learning, and genomic data privacy. I work extensively with Fully Homomorphic Encryption (FHE), optimizing FHE schemes algorithmically and developing algorithms to enable non-arithmetic operations within FHE. In privacy-preserving machine learning, I adapt machine learning algorithms to FHE-compatible formats, utilizing polynomial approximation techniques to achieve secure and efficient computation. My research in genomic data privacy emphasizes designing FHE-based frameworks that enable secure transformations of conventional genomic applications, protecting sensitive genomic information. I am also dedicated to advancing functional encryption by creating schemes that offer enhanced efficiency and functionality.
 
 ## News and Upcoming Events
+- [Dec, 2026] I will be promoted to Associate Research Scientist at Yale University, starting in March 2027!
+
+- [Dec, 2026] Invited to serve on the Program Committee of *ISMB 2027*.
+
 - [May, 2026] The paper "MRFHE: Mixed-Radix Fully Homomorphic Encryption with Better Batch Bootstrapping" is uploaded to *IACR ePrint Archive* ([link](https://eprint.iacr.org/2026/853)).
 
 - [Apr, 2026] Gave a talk "Advances in FHE" at *Yale University* (CT, United States).
@@ -40,7 +44,7 @@ redirect_from:
 
 - [Apr, 2023] Gave a talk "Homomorphic Encryption and Applications" at *Hanyang University* (Seoul, Korea).
 
-- [Mar, 2022] The paper [HPC+22] with the title "Secure Tumor Classification by Shallow Neural Network Using Homomorphic Encryption" is accepted to BMC Medical Genomics.
+- [Mar, 2022] The paper [HPC+22] with the title "Secure Tumor Classification by Shallow Neural Network Using Homomorphic Encryption" is accepted to BMC Genomics.
 
 - [Dec, 2021] Accepted the offer of Postdoctoral Research Associate from [Gamze Gürsoy](https://g2lab.org/), a professor in Columbia University and a member at the New York Genome Center. I'm moving to New York!
 

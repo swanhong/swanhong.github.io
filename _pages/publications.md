@@ -11,7 +11,7 @@ author_profile: true
 ## Journal
 
 1. [[HWCG25]](https://www.nature.com/articles/s41467-025-57393-6) "Secure and Scalable Gene Expression Quantification with pQuant"  
-   **Seungwan Hong**, Conor R. Walker, Annie Y. Choi, and Gamze Gürsoy  
+   **Seungwan Hong**, Conor R. Walker, Yoolim A. Choi, and Gamze Gürsoy  
    *Nature Communications*, 2025.
 
 1. [[BBK+24]](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-024-03447-9) "Ultra-Secure Storage and Analysis of Genetic Data for the Advancement of Precision Medicine"  
@@ -24,7 +24,7 @@ author_profile: true
 
 1. [[HPC+22]](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-022-08469-w) "Secure Tumor Classification by Shallow Neural Network Using Homomorphic Encryption"  
    **Seungwan Hong**, Jai Hyun Park, Wonhee Cho, Hyeongmin Choe, and Jung Hee Cheon  
-   *BMC Medical Genomics*, 2022.
+   *BMC Genomics*, 2022.
 
 1. [[KHB+21]](https://www.sciencedirect.com/science/article/pii/S240547122100288X) "Ultra-Fast Homomorphic Encryption Models Enable Secure Outsourcing of Genotype Imputation"  
    \*Miran Kim, \*Arif Harmanci, Jean-Philippe Bossuat, Sergiu Carpov, Jung Hee Cheon, Ilaria Chillotti, Wonhee Cho, David Froelicher, Nicolas Gama, Mariya Georgieva, **Seungwan Hong**, Jean-Pierre Hubaux, Duhyeong Kim, Kristin Lauter, Yiping Ma, Lucila Ohno-Machado, Heidi Sofia, Yongha Son, Yongsoo Song, Juan Troncoso-Pastoriza, and Xiaoqian Jiang  
@@ -58,9 +58,9 @@ author_profile: true
    †Jung Hee Cheon, **Seungwan Hong**, Minsik Kang, Jonghyun Kim, Taeseong Kim, Changmin Lee, and Junho Lee  
    *IACR Cryptol. ePrint Arch.*, 2026.
 
-1. [[HKLS25]](https://eprint.iacr.org/2024/1859) "Non-interactive Fully Encrypted Machine Learning Protocol for Inference"  
+1. [[HKLS24]](https://eprint.iacr.org/2024/1859) "Non-interactive Fully Encrypted Machine Learning Protocol for Inference"  
    †**Seungwan Hong**, Jiseung Kim, Changmin Lee, and Minhye Seo  
-   *IACR Cryptol. ePrint Arch.*, 2025.
+   *IACR Cryptol. ePrint Arch.*, 2024.
 
 1. [[CHK20]](https://eprint.iacr.org/2020/1581) "Remark on the Security of CKKS Scheme in Practice"   
    †Jung Hee Cheon, **Seungwan Hong**, and Duhyeong Kim  
