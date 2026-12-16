@@ -14,7 +14,7 @@ author_profile: true
    **Seungwan Hong**, Conor R. Walker, Yoolim A. Choi, and Gamze Gürsoy  
    *Nature Communications*, 2025.
 
-1. [[BBK+24]](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-024-03447-9) "Ultra-Secure Storage and Analysis of Genetic Data for the Advancement of Precision Medicine"  
+1. [[BBK+24]](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-024-03447-9) "SQUiD: Ultra-Secure Storage and Analysis of Genetic Data for the Advancement of Precision Medicine"  
    \*Jacob Blindenbach, \*Jiayi Kang, **\*#Seungwan Hong**, Caline Karam, Thomas Lehner, and #Gamze Gürsoy  
    *Genome Biology*, 2024.
 

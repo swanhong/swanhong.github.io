@@ -32,7 +32,7 @@ redirect_from:
 
 <!-- - [Nov, 2024] The paper "Fully Encrypted Machine Learning Protocol using Functional Encryption" is uploaded to ePrint Archive. We proposed fully encrypted fE-based PPML protocol, which supports the evaluation of arbitrary functions over encrypted data with no information leakage during computation, for the first time ([link](https://eprint.iacr.org/2024/1859)). 
 
-- [Oct, 2024] The paper "Ultra-Secure Storage and Analysis of Genetic Data for the Advancement of Precision Medicine" is accepted for publication in *Genome Biology*.
+- [Oct, 2024] The paper "SQUiD: Ultra-Secure Storage and Analysis of Genetic Data for the Advancement of Precision Medicine" is accepted for publication in *Genome Biology*.
 
 - [Jun, 2024] The paper "Ultra-secure storage and analysis of genetic data for the advancement of precision medicine" is uploaded on [Biorxiv](https://www.biorxiv.org/content/10.1101/2024.06.14.599105v1).
 
