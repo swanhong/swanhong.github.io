@@ -48,6 +48,10 @@ author_profile: true
 
 ## Conference
 
+1. [HC27] "SF-RVAT: Secure Federated Rare-Variant Association Testing"  
+   **Seungwan Hong** and Hyunghoon Cho  
+   *Research in Computational Molecular Biology (RECOMB)*, 2027.
+
 1. [[HHCP19]](https://ojs.aaai.org/index.php/AAAI/article/view/5000) "Logistic Regression on Homomorphic Encrypted Data at Scale"  
    Kyoohyung Han, **Seungwan Hong**, Jung Hee Cheon, and Daejun Park  
    *Innovative Applications of Artificial Intelligence (IAAI)*, 2019.

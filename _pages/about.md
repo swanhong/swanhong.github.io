@@ -14,6 +14,8 @@ redirect_from:
  My primary research focuses on practical applications of cryptosystems, especially in homomorphic encryption, privacy-preserving machine learning, and genomic data privacy. I work extensively with Fully Homomorphic Encryption (FHE), optimizing FHE schemes algorithmically and developing algorithms to enable non-arithmetic operations within FHE. In privacy-preserving machine learning, I adapt machine learning algorithms to FHE-compatible formats, utilizing polynomial approximation techniques to achieve secure and efficient computation. My research in genomic data privacy emphasizes designing FHE-based frameworks that enable secure transformations of conventional genomic applications, protecting sensitive genomic information. I am also dedicated to advancing functional encryption by creating schemes that offer enhanced efficiency and functionality.
 
 ## News and Upcoming Events
+- [Dec, 2026] The paper "SF-RVAT: Secure Federated Rare-Variant Association Testing" is accepted for oral presentation at *RECOMB 2027* (Toronto, Canada).
+
 - [Dec, 2026] I will be promoted to Associate Research Scientist at Yale University, starting in March 2027!
 
 - [Dec, 2026] Invited to serve on the Program Committee of *ISMB 2027*.
